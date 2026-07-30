@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Razak Mohammed</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    .profile-pic {
+      width: 200px;
+      border-radius: 10px;
+    }
+  </style>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <span class="my-profile">RM. (CZ)</span>
+        <nav>
+          <a href="index.html" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#project">Projects</a>
+          <a href="#">Music API</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-row">
+        <img class="profile-pic" src="images/profile.jpeg" alt="Profile Picture" />
+        <div>
+          <p class="hello">HELLO, I'M</p>
+          <h1>RAZAK MOHAMMED</h1>
+          <h2>( Captain Zack® )</h2>
+          <p class="hero-text">
+            Computer Science Student &middot; Future Developer
+          </p>
+          <div class="hero-buttons">
+            <a href="#project" class="btn">See my work</a>
+            <a href="#" class="btn btn-outline">Contact me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="chip-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>C++</li>
+          <li>Python</li>
+          <li>My SQL</li>
+          <li>Cyber Security Analysis</li>
+          <li>Ethical Hacking</li>
+          <li>Git &amp; GitHub</li>
+          <li>Problem Solving</li>
+          <li>Critical Thinking</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="project" class="section section-alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="card-grid">
+          <article class="card">
+            <img class="card-img" src="images/project-website.svg" alt="Screenshot of My First Website project" />
+            <div class="card-body">
+              <h3>My First Website</h3>
+              <p>Built with HTML and CSS, hosted on GitHub Pages.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/project-music.svg" alt="Screenshot of Music Explorer project" />
+            <div class="card-body">
+              <h3>Music Explorer</h3>
+              <p>
+                Fetches songs from a public API and renders them as cards. Try
+                it &rarr;
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/project-password.svg" alt="Screenshot of Password Strength and Breach Checker project" />
+            <div class="card-body">
+              <h3>Password Strength &amp; Breach Checker</h3>
+              <p>
+                A Python-powered tool that scores password strength and checks
+                it safely against known breaches. Coming soon &rarr;
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="github-repos-section" class="section section-alt">
+      <div class="container">
+        <h2>Latest from GitHub</h2>
+        <div id="github-repos" class="card-grid">
+          <p id="github-status">Loading repositories…</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I'm Razak Mohammed, a Computer Science student with a growing passion
+          for building things on the web and understanding how to keep them
+          secure. My foundation is in HTML, CSS, SQL, and Python, and I'm
+          currently deepening my knowledge of cybersecurity and ethical hacking
+          &mdash; learning not just how systems are built, but how they can be
+          broken and defended.
+        </p>
+        <p>
+          I enjoy projects that sit at the intersection of development and
+          security: clean, functional front-end interfaces backed by logic that
+          respects data and privacy. Whether it's a personal portfolio, a small
+          API-driven app, or a tool that helps people practice safer digital
+          habits, I like learning by building and shipping real, working code.
+        </p>
+        <p>
+          I'm always open to collaborating on projects, learning from others in
+          the field, or just talking tech &mdash; feel free to reach out.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Get In Touch</h2>
+        <form
+          class="contact-form"
+          onsubmit="
+            event.preventDefault();
+            alert(
+              'Thanks! This form is a demo — connect it to a backend or a service like Formspree to receive real messages.',
+            );
+          "
+        >
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Your email" required />
+          <textarea
+            name="message"
+            placeholder="Your message"
+            rows="4"
+            required
+          ></textarea>
+          <button type="submit" class="btn btn-solid">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>&copy; 2026 Razak Mohammed. Built with HTML &amp; CSS.</p>
+        <div class="social-links">
+          <a
+            href="https://github.com/Captainzack1"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            >GitHub</a
+          >
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:you@example.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+    <script>
+      // Dark mode toggle
+      const themeToggle = document.getElementById("theme-toggle");
+      themeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+        themeToggle.textContent = document.body.classList.contains("dark-mode")
+          ? "☀️"
+          : "🌙";
+      });
+
+      // Fade-in on scroll
+      const revealEls = document.querySelectorAll(".section, .hero");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("reveal");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 },
+      );
+      revealEls.forEach((el) => observer.observe(el));
+
+      // Back to top button
+      const backToTop = document.getElementById("back-to-top");
+      window.addEventListener("scroll", () => {
+        backToTop.classList.toggle("show", window.scrollY > 400);
+      });
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Live GitHub repos
+      const GITHUB_USERNAME = "Captainzack1";
+      const repoContainer = document.getElementById("github-repos");
+      const statusEl = document.getElementById("github-status");
+
+      fetch(
+        `https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=6`,
+      )
+        .then((res) => {
+          if (!res.ok) throw new Error("GitHub API request failed");
+          return res.json();
+        })
+        .then((repos) => {
+          if (!Array.isArray(repos) || repos.length === 0) {
+            statusEl.textContent = "No public repositories found yet.";
+            return;
+          }
+
+          statusEl.remove();
+
+          repos
+            .filter((repo) => !repo.fork)
+            .forEach((repo) => {
+              const card = document.createElement("article");
+              card.className = "card";
+
+              const description = repo.description
+                ? repo.description
+                : "No description provided.";
+              const language = repo.language ? repo.language : "—";
+              const updated = new Date(repo.updated_at).toLocaleDateString(
+                "en-US",
+                { year: "numeric", month: "short", day: "numeric" },
+              );
+
+              card.innerHTML = `
+                <div class="card-img card-img-teal"></div>
+                <div class="card-body">
+                  <h3>${repo.name}</h3>
+                  <p>${description}</p>
+                  <div class="repo-meta">
+                    <span>${language}</span>
+                    <span>★ ${repo.stargazers_count}</span>
+                    <span>Updated ${updated}</span>
+                  </div>
+                  <a href="${repo.html_url}" target="_blank" rel="noopener" class="repo-link">View on GitHub &rarr;</a>
+                </div>
+              `;
+              repoContainer.appendChild(card);
+            });
+        })
+        .catch(() => {
+          statusEl.textContent =
+            "Could not load repositories right now. Visit my GitHub directly instead.";
+        });
+    </script>
+  </body>
+</html>
